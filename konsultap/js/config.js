@@ -1,0 +1,3 @@
+window.KONSULTAP_API = '';
+
+window.KONSULTAP_GOOGLE_CLIENT_ID = '';
